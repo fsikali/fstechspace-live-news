@@ -1,29 +1,27 @@
-"use client";
-
 import Link from "next/link";
 
 export default function Header() {
   return (
-    <header className="sticky top-0 z-50 bg-gray-950/80 backdrop-blur border-b border-gray-800">
-      <div className="w-full px-8 py-3 flex justify-between items-center">
-
-        <h1 className="text-lg font-bold">
+    <header className="site-header">
+      <div className="header-brand">
+        <Link href="/" className="brand-name">
           FSTechSpace TV
-        </h1>
+        </Link>
 
-        <nav className="flex gap-6 text-sm text-gray-400">
-
-          <Link href="/" className="hover:text-white">
-            Feed
-          </Link>
-
-          <Link href="/dashboard" className="hover:text-white">
-            Dashboard
-          </Link>
-
-        </nav>
-
+        <p className="edition-date">
+          Thursday, December 10, 2026 · Daily Edition
+        </p>
       </div>
+
+      <nav className="main-nav">
+        <a href="#featured">Featured</a>
+        <a href="#latest">Latest</a>
+        <a href="#briefing">Briefing</a>
+      </nav>
+
+      <a href="#subscribe" className="subscribe-button">
+        Subscribe
+      </a>
     </header>
   );
 }
