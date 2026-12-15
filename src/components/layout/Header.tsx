@@ -64,11 +64,11 @@ export default function Header() {
 
             <div className="min-w-0">
               <h1 className="truncate text-xl font-black tracking-tight text-slate-950 sm:text-2xl">
-                FS<span className="text-red-600">Tech</span>Space
+                FS<span className="text-red-600">Tech</span>Space TV
               </h1>
 
               <p className="text-[10px] font-semibold uppercase tracking-[0.25em] text-slate-500 sm:text-xs">
-                TV · News & Insights
+                Technology · News & Insights
               </p>
             </div>
           </Link>
