@@ -16,3 +16,14 @@ export interface BriefingItem {
   title: string; 
   description: string;
 }
+
+export interface LeadStoryData {
+  category: string; 
+  headline: string; 
+  summary: string; 
+  author: string; 
+  readingTime: string;
+  image: string;
+  imageAlt: string; 
+  href: string;
+}
