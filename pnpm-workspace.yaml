@@ -1,0 +1,10 @@
+allowBuilds:
+  bui: true
+  builds: true
+permissions:
+  bui:
+    skills: true
+  builds:
+    skills: true
+  sharp:
+    build: false
